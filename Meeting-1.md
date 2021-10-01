@@ -1,3 +1,7 @@
+9-8-2021
+
+40 minutes
+
 Discuss SRS sections 1, 2, and 3.
 
 Decide on making barebones email client.
