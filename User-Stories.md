@@ -22,9 +22,9 @@ point: 2<br>
 priority: 2<br>
 steps: use search query at top of page, linking the inbox table with regex in HTML<br>
 
-# Forward emails
-I want to be able to forward emails in my inbox to other users
-point: 2
-priority: 1
-steps: press forward button, input recipient's email, press send
+# Forward emails<br>
+I want to be able to forward emails in my inbox to other users<br>
+point: 2<br>
+priority: 1<br>
+steps: press forward button, input recipient's email, press send<br>
 
