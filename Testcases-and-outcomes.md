@@ -1,24 +1,24 @@
 # Login correct<br>
-input: match between email and password<br>
-expected outcome: send user to current their dashboard<br> 
-system outcome: HTML dashboard (/login) web page is loaded to localhost
+Input: match between email and password<br>
+Expected outcome: send user to current their dashboard<br> 
+System outcome: HTML dashboard (/login) web page is loaded to localhost
 
 # Login incorrect<br>
-input: mismatch between email and password, or either email or password not found<br>
-expected outcome: reroute user to the login page<br>
-system output: current login page is loaded again without input (email, password)<br> 
+Input: mismatch between email and password, or either email or password not found<br>
+Expected outcome: reroute user to the login page<br>
+System output: current login page is loaded again without input (email, password)<br> 
 
 # Successful login to dashboard<br> 
-input: email, password combination within internal database, linked to Google <br>
-expected outcome: loop over contents in current inbox for display<br>
-system output: CSS-integrated display for inbox contents<br>
+Input: email, password combination within internal database, linked to Google <br>
+Expected outcome: loop over contents in current inbox for display<br>
+System output: CSS-integrated display for inbox contents<br>
 
 # Compose new email<br>
-input: HTML types (mapped to Flask object) for input to email text, subject and valid recipient email<br>
-expected outcome: compose/edit text, subject, and recipient for current email can all be edited<br>
-system output: three text boxes, one each for compose/edit, subject, and recipient (CSS enabled)<br>
+Input: HTML types (mapped to Flask object) for input to email text, subject and valid recipient email<br>
+Expected outcome: compose/edit text, subject, and recipient for current email can all be edited<br>
+System output: three text boxes, one each for compose/edit, subject, and recipient (CSS enabled)<br>
 
 # Send current email:<br> 
-input: filled information boxes, and mapping between Flask and HTML for send button click to object attributes<br>
-expected outcome: successful sending to the recipient specified<br>
-system outcome: display message for successfully sent email, load inbox
+Input: filled information boxes, and mapping between Flask and HTML for send button click to object attributes<br>
+Expected outcome: successful sending to the recipient specified<br>
+System outcome: display message for successfully sent email, load inbox
