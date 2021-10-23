@@ -1,5 +1,3 @@
-## Welcome to the 5_group wiki!
-
 # Meeting 1
 **9-8-2021** 
 **40 minutes**
