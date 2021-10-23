@@ -19,7 +19,7 @@ point: 2<br>
 priority: 2<br>
 
 # Forward emails
-I want to be able to forward an email in my inbox to someone else
-point: 2
-priority: 1
+I want to be able to forward an email in my inbox to someone else<br>
+point: 2<br>
+priority: 1<br>
 
