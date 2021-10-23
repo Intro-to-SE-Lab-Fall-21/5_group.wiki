@@ -1,7 +1,7 @@
 ## Welcome to the 5_group wiki!
 
 # **Meeting 1** 
-**9-8-2021**
+**9-8-2021** 
 **40 minutes**
 
 Discuss SRS sections 1, 2, and 3.
