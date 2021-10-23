@@ -45,3 +45,11 @@ At the end of Sprint 2 users will be able to login to their account and compose 
 **40 minutes**
 
 Planned for connecting Flask and HTML components for button clicks to functions: account creation and compose ema
+
+# Meeting 6
+**9-13-2021**
+**40 minutes**
+
+# Meeting 7
+**9-20-2021**
+**40 minutes**
