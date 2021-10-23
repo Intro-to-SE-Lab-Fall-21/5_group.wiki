@@ -8,7 +8,7 @@ I want to be able to compose, edit, and send emails to other users.<br>
 point: 3<br>
 priority: 1<br>
 
-# Attachments <br>
+# Send attachments <br>
 I want to be able to attach files to the emails I send.<br>
 point: 2<br>
 priority: 2<br>
