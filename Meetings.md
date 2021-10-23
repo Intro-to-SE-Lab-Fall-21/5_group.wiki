@@ -48,6 +48,8 @@ Planned for connecting Flask and HTML components for button clicks to functions:
 **9-13-2021**
 **40 minutes**
 
+Discussed changes that had been made thus far, divided up work and planned for finishing by next week to present.
+
 # Meeting 7
 **9-20-2021**
 **40 minutes**
