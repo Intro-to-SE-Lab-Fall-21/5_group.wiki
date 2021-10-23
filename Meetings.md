@@ -42,14 +42,16 @@ At the end of Sprint 2 users will be able to login to their account and compose 
 **9-6-2021**
 **40 minutes**
 
-Planned for connecting Flask and HTML components for button clicks to functions: account creation and compose email.
+Planned for connecting Flask and HTML components for button clicks to functions: account creation and compose email
 
 # Meeting 6
 **9-13-2021**
 **40 minutes**
 
-Discussed changes that had been made thus far, divided up work and planned for finishing by next week to present.
+Discussed changes that had been made thus far, divided up work and planned for finishing by next week to present
 
 # Meeting 7
 **9-20-2021**
 **40 minutes**
+
+Showed off what functionality we had, planned for sprint 4
